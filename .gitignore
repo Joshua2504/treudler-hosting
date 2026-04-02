@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+mariadb/data/
+.DS_Store
+.idea/
+*.swp
+*.log
